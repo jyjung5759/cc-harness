@@ -1,0 +1,15 @@
+{
+  "_comment": "이 파일을 settings.local.json으로 복사하고 개인 설정을 추가하세요. gitignore됩니다.",
+  "defaultMode": "default",
+  "effortLevel": "medium",
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npx *)",
+      "Bash(node *)"
+    ]
+  },
+  "env": {
+    "MY_CUSTOM_VAR": "value"
+  }
+}
