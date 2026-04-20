@@ -60,6 +60,15 @@ chmod +x /your-project/.claude/hooks/*.sh
 
 ## 상세 문서
 
+**설정 가이드**
 - [설정 가이드](docs/setup-guide.md)
 - [Hooks 작성 가이드](docs/hooks-guide.md)
 - [Skills 작성 가이드](docs/skills-guide.md)
+
+**프로젝트 유형별 적용 가이드**
+- [개요 및 비교표](docs/project-types/overview.md)
+- [Backend REST API](docs/project-types/01-backend-api.md) — Node.js + TypeScript + PostgreSQL
+- [ML / Data Science](docs/project-types/02-ml-datascience.md) — Python + FastAPI + MLflow
+- [Frontend](docs/project-types/03-frontend.md) — Next.js 14 + TypeScript + Tailwind
+- [DevOps / Infrastructure](docs/project-types/04-devops-infra.md) — Terraform + GitHub Actions
+- [모노레포](docs/project-types/05-monorepo.md) — Turborepo
